@@ -22,7 +22,7 @@
 </a>
 </div>  
 
-[Project](https://github.com/Yrxxxxxxxx1007/LT-OPD) · [Training data](https://huggingface.co/datasets/yyy051007/LT-OPD-14K) · [Evaluation](src/evaluation/README.md) · [Checkpoints](src/learnable_merge)  
+[Project](https://github.com/Yrxxxxxxxx1007/LT-OPD) · [Training data](https://huggingface.co/datasets/yyy051007/LT-OPD-14K) · [Evaluation](src/evaluation/README.md) · [Checkpoints](src/learnable_merge) · [DivPrune checkpoint](https://huggingface.co/yyy051007/LT-OPD-DivPrune)  
 
 
 #### 🔥🔥🔥 News
