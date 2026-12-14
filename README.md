@@ -22,12 +22,12 @@
 </a>
 </div>  
 
-[Project](https://github.com/Yrxxxxxxxx1007/LT-OPD) · [Training data](https://huggingface.co/datasets/yyy051007/LT-OPD-14K) · [Evaluation](src/evaluation/README.md) · [Checkpoints](src/learnable_merge) · [DivPrune checkpoint](https://huggingface.co/yyy051007/LT-OPD-DivPrune)  
+[Project](https://github.com/Yrxxxxxxxx1007/LT-OPD) · [Training data](https://huggingface.co/datasets/yyy051007/LT-OPD-14K) · [Evaluation](src/evaluation/README.md) · [Checkpoints](src/learnable_merge)  
 
 
 #### 🔥🔥🔥 News
 
-- **2026-12-10:** We find that LT-OPD can work well across **various** visual token reduction methods! With DART, overall score 80.4%; with DivPrune, overall score even **84.1%**!  
+- **2026-12-10:** We find that LT-OPD can work well across **various** visual token reduction methods! With DART, overall score 80.4%; with DivPrune, overall score even **84.1%**! [DivPrune checkpoint](https://huggingface.co/yyy051007/LT-OPD-DivPrune)  
 - **2026-10-05:** The trained checkpoints of [newest verstion](src/learnable_merge) of LT-OPD is released. The scores are higher, 82.3%-><strong>84.5%</strong> of the full-token model!  
 - **2026-09-25:** This repo (code and data) is released.
 
