@@ -1,5 +1,5 @@
 # [🏆ICLR'27] Fewer Tokens, More Self-Teaching: On-Policy Self-Distillation for Extreme Visual Token Reduction    
-[Junxian Li](https://lijunxian111.github.io), [Ruixuan Yang](https://openreview.net/profile?id=~Ruixuan_Yang2), [Tianao Zhang](https://scholar.google.com/citations?user=Cb34iaEAAAAJ&hl=en&oi=ao), [Tiange Xu](http://openreview.net/profile?id=~Tiange_Xu1), [Weisheng Dong](https://scholar.google.com/citations?user=-g58LsoAAAAJ&hl=en&oi=ao), and [Yulun Zhang](https://yulunzhang.com)  
+[Junxian Li](https://lijunxian111.github.io), [Ruixuan Yang](https://openreview.net/profile?id=~Ruixuan_Yang2), [Tianao Zhang](https://zta20040910.github.io/), [Tiange Xu](http://openreview.net/profile?id=~Tiange_Xu1), [Weisheng Dong](https://scholar.google.com/citations?user=-g58LsoAAAAJ&hl=en&oi=ao), and [Yulun Zhang](https://yulunzhang.com)  
 
 "Fewer Tokens, More Self-Teaching: On-Policy Self-Distillation for Extreme Visual Token Reduction", arXiv 2026  
 
